@@ -1,37 +1,39 @@
-class Orange:
+   class Orange:
+
     # Constructor to initialize Orange objects
     def __init__(self, color, weight):
-        self.color = color
-        self.weight = weight
+        # TODO: Initialize color and weight
+        pass
 
     # Method to display orange details
     def display(self):
-        print("Orange Color:", self.color)
-        print("Orange Weight:", self.weight, "grams")
+        # TODO: Display orange color and weight
+        pass
 
 
 class Basket:
+
     # Constructor to initialize Basket objects
     def __init__(self):
-        self.oranges = []
+        # TODO: Create an empty list to store oranges
+        pass
 
     # Method to add an orange to the basket
     def add_orange(self, orange):
-        self.oranges.append(orange)
-        print(orange.color, "orange added to basket.")
+        # TODO: Add orange to the list
+        pass
+
+        # TODO: Display orange added message
 
     # Method to display basket contents
     def display_basket(self):
-        print("\nBasket Contents:")
-        for orange in self.oranges:
-            orange.display()
+        # TODO: Display all oranges in the basket
+        pass
 
     # Method to calculate total weight
     def total_weight(self):
-        total = 0
-        for orange in self.oranges:
-            total += orange.weight
-        print("Total Weight:", total, "grams")
+        # TODO: Calculate and display total weight
+        pass
 
 
 # Creating Orange objects
